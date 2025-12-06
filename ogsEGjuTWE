@@ -1,0 +1,22 @@
+```python
+import random
+
+animals = ['cat', 'dog', 'elephant', 'monkey']
+random_animal = random.choice(animals)
+print(f"My favorite animal is: {random_animal}")
+
+numbers = [1, 2, 3, 4, 5]
+random.shuffle(numbers)
+print(f"Shuffled numbers: {numbers}")
+
+user_input = input("Enter a number: ")
+try:
+    num = int(user_input)
+    print(f"The square of {num} is {num**2}")
+except ValueError:
+    print("Input is not a number")
+
+colors = {'red': '#FF0000', 'blue': '#0000FF', 'green': '#00FF00'}
+random_color = random.choice(list(colors.keys()))
+print(f"The color {random_color} has the hexadecimal code {colors[random_color]}")
+```
